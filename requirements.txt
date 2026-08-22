@@ -1,0 +1,13 @@
+langchain
+langchain-community
+chromadb
+sentence-transformers
+transformers
+torch
+PyPDF2
+python-docx
+fastapi
+uvicorn
+streamlit
+pydantic
+python-multipart

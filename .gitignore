@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+*.pkl
+*.joblib
+chroma_db/
+.ipynb_checkpoints/
+venv/
+uploaded_docs/
